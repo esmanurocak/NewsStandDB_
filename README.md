@@ -1,38 +1,48 @@
-# NewsstandDB
+# NewsStandDB
 
-DBMS course project, Group 6, Düzce University.
-A database for the subscription records of a newspaper and magazine newsstand.
-SQL Server back end, C# Windows Forms front end.
+A simple and structured database management application for tracking newspaper and magazine newsstand subscriptions. Built with **Microsoft SQL Server (T-SQL)** and **C# (.NET Windows Forms)**, the project covers subscription management, payment tracking, and reporting through relational database design, triggers, and stored procedures.
 
-Group members: Edanur Bekrek, Edanur Tokar, Esmanur Ocak, Azra Duran
+## Features
 
-## Running the database
+- **Subscription Management:** Record, update, and monitor customer subscriptions for newspapers and magazines.
+- **Payment Tracking:** Manage subscription payments and keep payment records synchronized with automated database logic.
+- **Reporting:** View and summarize subscription and payment data through structured SQL queries and reports.
+- **Database Automation:** Uses T-SQL **triggers** and **stored procedures** to enforce data consistency and simplify repetitive operations.
+- **Desktop Interface:** Clean Windows Forms interface built for easy interaction and demonstration.
 
-Open the files in the `Database` folder in SSMS and run them in this order:
+## Modules
 
-1. `01_CreateTables.sql` - creates the database and the tables (deletes old data)
-2. `02_Subscriptions.sql` (Bekrek)
-3. `03_Customers.sql` (Ocak)
-4. `04_Report1.sql` (Tokar)
-5. `05_Report2.sql` (Duran)
-6. `06_SampleData.sql` - sample data (it uses the triggers, so run it last)
+- **Subscriptions:** Customer and publication subscription records.
+- **Payments:** Payment entries, status tracking, and trigger-backed updates.
+- **Reports:** Summary views and report generation for subscription activity.
 
-If you run 01 again, run all the others again too.
+## Tech Stack
 
-Sample users: `Admin` / `Admin123`, and `selda`, `kerem`, `stajyer` with password `1234`.
+- **Database:** Microsoft SQL Server (T-SQL — tables, triggers, stored procedures)
+- **Backend / UI:** C# (.NET Windows Forms)
+- **Tools:** Visual Studio, SQL Server Management Studio (SSMS)
 
-ER diagram and schema are in the `Docs` folder (open with app.diagrams.net).
+## Getting Started
 
-## Running the program
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/esmanurocak/NewsStandDB_.git](https://github.com/esmanurocak/NewsStandDB_.git)
+   ```
+2. **Set up the database:**
+   - Open **SQL Server Management Studio (SSMS)** and connect to your local SQL Server instance.
+   - Run the SQL scripts in the repository to create the `NewsStandDB` database, tables, triggers, and stored procedures.
+3. **Configure the application:**
+   - Open the solution file in **Visual Studio**.
+   - Update the SQL Server connection string in the project configuration to match your local SQL Server instance name.
+4. **Run the project:**
+   - Build and start the Windows Forms application from Visual Studio.
 
-1. Run the database scripts first (see above).
-2. Open `App/NewsstandApp.sln` in Visual Studio 2022. It needs the ".NET desktop development" workload (.NET Framework 4.8).
-3. If your server is not `localhost\SQLEXPRESS`, change `Data Source` in `App/NewsstandApp/App.config` (for example `localhost`). Don't commit this change.
-4. Press F5 and log in with `Admin` / `Admin123`.
+## Project Context
 
-## Notes
+Coursework project for the Department of Computer Engineering (English Program), **Düzce University**.
 
-- Reports are saved as `.xls`. Excel says the file format and extension don't match, click Yes.
-- Import/Export uses CSV files with `;`. A sample file is in `App/SampleFiles/customers_import.csv`.
-- Backup writes `NewsstandDB.bak` to the backup folder of SQL Server. Restore reads the same file.
-- Our procedures start with `usp_`. Don't use `sp_`, SQL Server looks for those in master first.
+## Author
+
+**Esmanur Ocak**
+- GitHub: [esmanurocak](https://github.com/esmanurocak)
+- LinkedIn: [esmanur-ocak-8433112b0](https://www.linkedin.com/in/esmanur-ocak-8433112b0)
