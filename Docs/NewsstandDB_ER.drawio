@@ -1,0 +1,74 @@
+<mxfile host="app.diagrams.net" type="device">
+<diagram id="newsstand-er" name="ER Diagram">
+<mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="1280" math="0" shadow="0">
+<root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="title" value="NewsstandDB – ER Diagram (Chen Notation)" style="text;html=1;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="20" y="10" width="560" height="40" as="geometry"/></mxCell>
+<mxCell id="Customer" value="Customer" style="rounded=0;whiteSpace=wrap;html=1;align=center;fontSize=14;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="185" y="510" width="150" height="60" as="geometry"/></mxCell>
+<mxCell id="MAKES" value="MAKES" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="460" y="502" width="120" height="76" as="geometry"/></mxCell>
+<mxCell id="Subscription" value="Subscription" style="rounded=0;whiteSpace=wrap;html=1;align=center;fontSize=14;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="745" y="510" width="150" height="60" as="geometry"/></mxCell>
+<mxCell id="INCLUDES" value="INCLUDES" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1055" y="502" width="130" height="76" as="geometry"/></mxCell>
+<mxCell id="Publication" value="Publication" style="rounded=0;whiteSpace=wrap;html=1;align=center;fontSize=14;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1345" y="510" width="150" height="60" as="geometry"/></mxCell>
+<mxCell id="User" value="User" style="rounded=0;whiteSpace=wrap;html=1;align=center;fontSize=14;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="745" y="800" width="150" height="60" as="geometry"/></mxCell>
+<mxCell id="e_Customer_MAKES" value="1" style="endArrow=none;html=1;rounded=0;fontStyle=1;fontSize=14;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="Customer" target="MAKES"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e_MAKES_Subscription" value="N" style="shape=link;endArrow=none;html=1;rounded=0;fontStyle=1;fontSize=14;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="MAKES" target="Subscription"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e_Publication_INCLUDES" value="1" style="endArrow=none;html=1;rounded=0;fontStyle=1;fontSize=14;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="Publication" target="INCLUDES"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e_INCLUDES_Subscription" value="N" style="shape=link;endArrow=none;html=1;rounded=0;fontStyle=1;fontSize=14;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="INCLUDES" target="Subscription"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_Customer_CustomerID" value="CustomerID" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="31" y="407" width="118" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_Customer_CustomerID_Customer" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_Customer_CustomerID" target="Customer"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_Customer_Name" value="Name" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="205" y="377" width="110" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_Customer_Name_Customer" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_Customer_Name" target="Customer"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_Name_FirstName" value="FirstName" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="105" y="267" width="110" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_Name_FirstName_a_Customer_Name" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_Name_FirstName" target="a_Customer_Name"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_Name_LastName" value="LastName" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="305" y="267" width="110" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_Name_LastName_a_Customer_Name" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_Name_LastName" target="a_Customer_Name"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_Customer_Phone" value="Phone" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="375" y="407" width="110" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_Customer_Phone_Customer" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_Customer_Phone" target="Customer"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_Customer_Email" value="Email" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="20" y="517" width="110" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_Customer_Email_Customer" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_Customer_Email" target="Customer"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_Customer_Address" value="Address" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="40" y="627" width="110" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_Customer_Address_Customer" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_Customer_Address" target="Customer"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_Subscription_SubscriptionID" value="SubscriptionID" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="574" y="417" width="152" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_Subscription_SubscriptionID_Subscription" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_Subscription_SubscriptionID" target="Subscription"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_Subscription_StartDate" value="StartDate" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="545" y="327" width="110" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_Subscription_StartDate_Subscription" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_Subscription_StartDate" target="Subscription"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_Subscription_DurationMonths" value="DurationMonths" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="674" y="287" width="152" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_Subscription_DurationMonths_Subscription" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_Subscription_DurationMonths" target="Subscription"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_Subscription_EndDate" value="EndDate" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;dashed=1;" vertex="1" parent="1"><mxGeometry x="845" y="307" width="110" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_Subscription_EndDate_Subscription" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_Subscription_EndDate" target="Subscription"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_Subscription_TotalPrice" value="TotalPrice" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;dashed=1;" vertex="1" parent="1"><mxGeometry x="931" y="417" width="118" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_Subscription_TotalPrice_Subscription" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_Subscription_TotalPrice" target="Subscription"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_Subscription_Status" value="Status" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="765" y="637" width="110" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_Subscription_Status_Subscription" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_Subscription_Status" target="Subscription"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_Subscription_PaymentStatus" value="PaymentStatus" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="940" y="637" width="144" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_Subscription_PaymentStatus_Subscription" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_Subscription_PaymentStatus" target="Subscription"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_Publication_PublicationID" value="PublicationID" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="1198" y="407" width="144" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_Publication_PublicationID_Publication" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_Publication_PublicationID" target="Publication"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_Publication_MonthlyPrice" value="MonthlyPrice" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="1512" y="417" width="135" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_Publication_MonthlyPrice_Publication" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_Publication_MonthlyPrice" target="Publication"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_Publication_Title" value="Title" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="1205" y="617" width="110" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_Publication_Title_Publication" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_Publication_Title" target="Publication"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_Publication_PublicationType" value="PublicationType" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="1320" y="712" width="161" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_Publication_PublicationType_Publication" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_Publication_PublicationType" target="Publication"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_Publication_Publisher" value="Publisher" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="1495" y="640" width="110" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_Publication_Publisher_Publication" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_Publication_Publisher" target="Publication"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_User_UserID" value="UserID" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="565" y="692" width="110" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_User_UserID_User" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_User_UserID" target="User"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_User_Username" value="Username" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="545" y="782" width="110" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_User_Username_User" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_User_Username" target="User"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_User_Password" value="Password" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="542" y="877" width="110" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_User_Password_User" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_User_Password" target="User"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_User_CanRead" value="CanRead" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="625" y="962" width="110" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_User_CanRead_User" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_User_CanRead" target="User"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_User_CanInsert" value="CanInsert" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="755" y="997" width="110" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_User_CanInsert_User" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_User_CanInsert" target="User"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_User_CanUpdate" value="CanUpdate" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="885" y="972" width="110" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_User_CanUpdate_User" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_User_CanUpdate" target="User"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="a_User_CanDelete" value="CanDelete" style="ellipse;whiteSpace=wrap;html=1;align=center;fontSize=12;" vertex="1" parent="1"><mxGeometry x="965" y="907" width="110" height="46" as="geometry"/></mxCell>
+<mxCell id="e_a_User_CanDelete_User" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="a_User_CanDelete" target="User"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="note" value="Dashed attributes are derived: the trigger calculates them.&lt;br&gt;User has no relationship: users only log in to the program and are not linked to the data." style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontStyle=2;" vertex="1" parent="1"><mxGeometry x="1100" y="880" width="560" height="44" as="geometry"/></mxCell>
+</root>
+</mxGraphModel>
+</diagram>
+</mxfile>
